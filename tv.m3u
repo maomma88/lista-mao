@@ -38,17 +38,17 @@ http://190.60.39.221:8000/play/a05m
 #EXTINF:-1, la red tv
 https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 
-#EXTINF:-1, Retro toons
-https://lbgo.bozztv.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
+#EXTINF:-1, Como Antes Tv
+https://tvstream.alojawebgt.net:3358/live/comoantestvlive.m3u8
 
-#EXTINF:-1, Tv Nosara
-https://latamvdo.com:3870/hybrid/play.m3u8
+#EXTINF:-1, Ultra tv
+https://micanal.ovh/livestreams/82.Y5V0JHNSYGDA.m3u8
 
 #EXTINF:-1, Ciudad Magica TV
 https://tuvideoonline.com.ar:3145/live/grupocitylive.m3u8
 
-#EXTINF:-1, Clasicos animados
-https://live20.bozztv.com/giatvplayout7/giatv-209599/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, Wepa tv
+https://183.giatvcdn.com/ssh101/ssh101/tvwxfxxgo/playlist.m3u8
 
 #EXTINF:-1, Best Clasics
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
@@ -94,9 +94,6 @@ https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
 
 #EXTINF:-1, Family ties
 https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8
-
-#EXTINF:-1, Forever kids
-https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
 
 #EXTINF:-1, More Tv Drama
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
